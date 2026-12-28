@@ -1,6 +1,6 @@
 context:
   name: saml-auth-proxy
-  version: "1.18.7"
+  version: "1.18.9"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/itzg/${{ name }}/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 8e847653592fa98114c1be54a95673d4a5c39f89c27c1e407fa9310e1bd5db46
+  sha256: 08b630f6c70bf3da9334f5db94e356c4b819343ca5d9a102cb3cb0635c5c878a
   target_directory: src
 
 build:
